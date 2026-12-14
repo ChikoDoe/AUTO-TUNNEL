@@ -49,7 +49,3 @@ ip -4 addr show ppp0
 ~~~bash
 sudo journalctl -u sstp-tunnel-stb.service -n 30 --no-pager
 ~~~
-
-## Catatan Keamanan
-- Jangan menulis *username*, *password*, atau data kredensial sensitif langsung ke dalam file skrip yang di-*push* ke repository publik.
-- Pastikan aturan port di sisi panel/dashboard tunnel dan *firewall* lokal (`ufw`) sudah sesuai dengan layanan tujuan (misalnya port SSH `22` atau port aplikasi lokal).
